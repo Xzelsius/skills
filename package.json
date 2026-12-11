@@ -13,7 +13,7 @@
   "devDependencies": {
     "@vscode-shellcheck/shellcheck-wasm": "0.1.1",
     "@wasm-fmt/shfmt": "0.2.7",
-    "editorconfig": "3.0.2",
+    "editorconfig": "4.0.3",
     "markdownlint-cli2": "0.23.3"
   }
 }
